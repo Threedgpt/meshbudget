@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshbudget"
+version = "0.1.0"
+description = "Zero-dependency CLI and Python library to inspect binary GLB (glTF 2.0) and binary STL headers and validate WebGL, game-engine, and 3D-printing budgets."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "3D GPT Engineering", email = "support@3dgpt.net" }
+]
+keywords = ["glb", "gltf", "stl", "3d", "webgl", "threejs", "blender", "3d-printing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+
+[project.urls]
+Homepage = "https://3dgpt.net/"
+Repository = "https://github.com/Threedgpt/meshbudget"
+Documentation = "https://docs.page/Threedgpt/3d-gpt"
+
+[project.scripts]
+meshbudget = "meshbudget.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["meshbudget*"]
